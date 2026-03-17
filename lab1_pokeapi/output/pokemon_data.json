@@ -1,0 +1,136 @@
+[
+  {
+    "name": "bulbasaur",
+    "height": 7,
+    "weight": 69,
+    "hp": 45,
+    "attack": 49,
+    "defense": 49,
+    "speed": 45,
+    "base_experience": 64,
+    "types": [
+      "grass",
+      "poison"
+    ]
+  },
+  {
+    "name": "ivysaur",
+    "height": 10,
+    "weight": 130,
+    "hp": 60,
+    "attack": 62,
+    "defense": 63,
+    "speed": 60,
+    "base_experience": 142,
+    "types": [
+      "grass",
+      "poison"
+    ]
+  },
+  {
+    "name": "venusaur",
+    "height": 20,
+    "weight": 1000,
+    "hp": 80,
+    "attack": 82,
+    "defense": 83,
+    "speed": 80,
+    "base_experience": 236,
+    "types": [
+      "grass",
+      "poison"
+    ]
+  },
+  {
+    "name": "charmander",
+    "height": 6,
+    "weight": 85,
+    "hp": 39,
+    "attack": 52,
+    "defense": 43,
+    "speed": 65,
+    "base_experience": 62,
+    "types": [
+      "fire"
+    ]
+  },
+  {
+    "name": "charmeleon",
+    "height": 11,
+    "weight": 190,
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "speed": 80,
+    "base_experience": 142,
+    "types": [
+      "fire"
+    ]
+  },
+  {
+    "name": "charizard",
+    "height": 17,
+    "weight": 905,
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "speed": 100,
+    "base_experience": 240,
+    "types": [
+      "fire",
+      "flying"
+    ]
+  },
+  {
+    "name": "squirtle",
+    "height": 5,
+    "weight": 90,
+    "hp": 44,
+    "attack": 48,
+    "defense": 65,
+    "speed": 43,
+    "base_experience": 63,
+    "types": [
+      "water"
+    ]
+  },
+  {
+    "name": "wartortle",
+    "height": 10,
+    "weight": 225,
+    "hp": 59,
+    "attack": 63,
+    "defense": 80,
+    "speed": 58,
+    "base_experience": 142,
+    "types": [
+      "water"
+    ]
+  },
+  {
+    "name": "blastoise",
+    "height": 16,
+    "weight": 855,
+    "hp": 79,
+    "attack": 83,
+    "defense": 100,
+    "speed": 78,
+    "base_experience": 239,
+    "types": [
+      "water"
+    ]
+  },
+  {
+    "name": "caterpie",
+    "height": 3,
+    "weight": 29,
+    "hp": 45,
+    "attack": 30,
+    "defense": 35,
+    "speed": 45,
+    "base_experience": 39,
+    "types": [
+      "bug"
+    ]
+  }
+]
